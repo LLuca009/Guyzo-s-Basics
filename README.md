@@ -10,7 +10,7 @@ Scarica il gioco dalla sezione Releases a destra su questa pagina e segui le ist
 2. Estrai tutto il contenuto dello .zip in una nuova cartella sul tuo PC (importante: non avviare il gioco direttamente da dentro lo zip!).
 3. Apri la cartella estratta e fai doppio clic su Guyzo's Basics.exe.
 
-📱 E come faccio a giocare da telefono? (Android)
+📱 E come faccio a giocare da telefono? (Android) (Esperimentale)
 
 Non serve un file diverso! Puoi avviare lo stesso identico file del PC direttamente sul tuo telefono Android usando l'emulatore gratuito Winlator insieme al profilo comandi già pronto per questo gioco.
 
