@@ -1,35 +1,39 @@
 # Guyzo-s-Basics
 🎮 Guyzo's Basics
 
-Benvenuti nella pagina ufficiale di Guyzo's Basics!
-Scarica il gioco dalla sezione Releases a destra su questa pagina e segui le istruzioni qui sotto in base al tuo dispositivo.
+Benvenuti nella pagina ufficiale di *Guyzo's Basics*!  
+Scarica il gioco dalla sezione *[Releases](../../releases)* a destra su questa pagina e segui le istruzioni qui sotto in base al tuo dispositivo.
 
-💻 Come giocare da PC (Windows)
+---
 
-1. Vai nella sezione Releases e scarica Guyzo's Basics.zip.
-2. Estrai tutto il contenuto dello .zip in una nuova cartella sul tuo PC (importante: non avviare il gioco direttamente da dentro lo zip!).
-3. Apri la cartella estratta e fai doppio clic su Guyzo's Basics.exe.
+## 💻 Come giocare da PC (Windows)
 
-📱 E come faccio a giocare da telefono? (Android) (Esperimentale)
+1. Vai nella sezione *[Releases](../../releases)* e scarica *Guyzo's Basics.zip*.
+2. *Estrai tutto il contenuto dello .zip* in una nuova cartella sul tuo PC (importante: non avviare il gioco direttamente da dentro lo zip!).
+3. Apri la cartella estratta e fai doppio clic su *Guyzo's Basics.exe*.
 
-Non serve un file diverso! Puoi avviare lo stesso identico file del PC direttamente sul tuo telefono Android usando l'emulatore gratuito Winlator insieme al profilo comandi già pronto per questo gioco.
+---
 
-1. Scarica il gioco e i comandi sul telefono
+## 📱 E come faccio a giocare da telefono? (Android)
 
-• Apri questa pagina dal browser del telefono, vai nella sezione Releases e scarica entrambi i file:
-	• Guyzo's Basics.zip (il gioco completo)
-	• Guyzos_Basics_Controls.icp (i comandi touch già configurati per il gioco)
-• Apri l'app File (o Archivio) del telefono, vai nella cartella Download ed estrai Guyzo's Basics.zip in una nuova cartella.
+Non serve un file diverso! Puoi avviare *lo stesso identico file del PC* direttamente sul tuo telefono Android usando l'app gratuita *GameHub* (funziona su tutti i telefoni, inclusi Redmi, Samsung e dispositivi MediaTek/Snapdragon).
 
-2. Installa Winlator e importa i comandi del gioco
+### 1. Scarica ed estrai il gioco sul telefono
+* Apri questa pagina dal browser del telefono, vai nella sezione *[Releases](../../releases)* e scarica *Guyzo's Basics.zip*.
+* Apri l'app *File* (o Archivio) del telefono, vai nella cartella *Download* ed *estrai lo .zip* in una nuova cartella.
 
-1. Scarica ed installa l'app gratuita Winlator (la trovi cercando "Winlator GitHub Releases" su Google e scaricando l'ultima versione .apk).
-2. Apri Winlator e concedi i permessi per accedere ai file.
-3. Tocca il menu a tre linee (≡) in alto a sinistra > Input Controls > Import profile e seleziona il file Guyzos_Basics_Controls.icp che hai scaricato.
+### 2. Installa GameHub e avvia Guyzo's Basics.exe
+1. Scarica ed installa l'app gratuita *GameHub* dal sito ufficiale *[://gamehub.xiaoji.com](https://gamehub.xiaoji.com)*.
+2. Apri *GameHub, vai su *Import PC Game* (o tocca *+*) e seleziona *Guyzo's Basics.exe** dalla cartella che hai estratto.
+3. Premi *Play* per avviare il gioco.
 
-3. Avvia Guyzo's Basics.exe e attiva i comandi
-
-1. Torna nella schermata principale di Winlator, tocca il + in alto a destra per creare un contenitore e conferma con la spunta ✓ in basso a destra.
-2. Tocca i tre puntini (⋮) accanto al contenitore appena creato e premi Run.
-3. Si aprirà un desktop stile Windows: fai doppio clic sull'icona D: (che corrisponde alla cartella Download del telefono), apri la cartella estratta di Guyzo's Basics e fai doppio clic su Guyzo's Basics.exe.
-4. Appena parte il gioco, scorri con il dito dal bordo sinistro dello schermo > Input Controls e seleziona Guyzos Basics: avrai subito l'analogico a sinistra e i pulsanti CORRI, USA, OGGETTO e DIETRO a destra!
+### 3. Imposta i comandi touch (modalità Tastiera & Mouse)
+1. Appena si avvia il gioco, *scorri con il dito dal bordo dello schermo* per aprire il menu laterale di GameHub.
+2. Vai nelle impostazioni dei controlli, cambia la modalità da Gamepad a *Keyboard & Mouse* e mappa i comandi così:
+   * *Analogico Sinistro:* W, A, S, D (per camminare)
+   * *Tasto Corri:* Left Shift (per correre)
+   * *Tasto Usa / Porta:* Mouse Left Click (per aprire porte e raccogliere i passaporti)
+   * *Tasto Oggetto:* Mouse Right Click (per usare gli oggetti)
+   * *Tasto Dietro:* Space (per guardarti alle spalle)
+3. Usa la metà destra dello schermo come touchpad per guardarti intorno e salva il layout!
+4.
